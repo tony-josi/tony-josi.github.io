@@ -5,14 +5,14 @@ address     { clear: right; }
 
 .www_title {
   font-family: "Georgia","Palatino","Times","Roman";
-  font-size: 33pt;
+  font-size: 30pt;
   text-align: center;
 }
 
 .www_sidebar {
   text-align: center;
   font-family: "Georgia","Palatino","Times","Roman";
-  font-size: 12pt;
+  font-size: 11pt;
   margin-left: 0em; margin-right: 0em;
   padding: 0.15em;
   width: 100%;
@@ -27,9 +27,9 @@ address     { clear: right; }
   vertical-align: middle;
   font-family: "Georgia","Palatino","Times","Roman";
   font-weight: bold;
-  font-size: 18pt;
+  font-size: 12pt;
   background: #f7f7f7;
-  padding: 0.1em;
+  padding: 0.2em 0.1em;
   width: 100%;
   margin-bottom: 0.3em;
 }
@@ -66,7 +66,7 @@ footer {
   color: #494949;
   margin: 1.5rem 0 1rem 0;
   text-align: center;
-  font-size: 10pt;
+  font-size: 11pt;
 }
 
 small {
@@ -78,12 +78,12 @@ small {
   overflow: auto;
   padding: 0.5em;
   border: 1px solid #cccccc;
-  background: #fafafa;
+  background: none;
   margin-bottom: 0.5em;
 }
 
 .div2_box p {
-  font-size: 12pt;
+  font-size: 11pt;
 }
 
 ul {
@@ -95,3 +95,9 @@ ol {
   margin: 0.3em 0;
   padding-left: 1.5em;
 }
+
+.div2_box li {
+  font-size: 11pt;
+}
+
+
